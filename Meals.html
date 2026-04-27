@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>الوجبات — مطعم الأصالة</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="home.html">الرئيسية</a>
+  <a href="AboutUs.html">من نحن</a>
+  <a href="Meals.html" class="active">الوجبات</a>
+  <span class="brand">مطعم الأصالة</span>
+</nav>
+
+<div class="page">
+
+  <h1>قائمة الوجبات المتوفرة</h1>
+  <p>اختر الوجبات التي ترغب بها ثم اضغط <strong>متابعة</strong>.</p>
+
+  <table id="mealsTable">
+    <thead>
+      <tr>
+        <th>الرمز</th>
+        <th>الوجبة</th>
+        <th>السعر</th>
+        <th>إظهار التفاصيل</th>
+        <th>اختيار</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <!-- 1 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-001</td>
+        <td class="col-name">وجبة سمك بوري مشوي لشخصين</td>
+        <td class="col-price" data-price="110000">110,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> مأكولات بحرية &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> المصري<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>4 سمكات بوري أحمر، مغسولة ومنظفة.</li>
+            <li>بضعة أوراق من الأوريجانو الطازج، مقطعة.</li>
+            <li>1 ملعقة صغيرة من ملح الطعام.</li>
+            <li>1 ملعقة صغيرة من الفلفل الأسود المطحون.</li>
+          </ul>
+          <strong>الصلصة:</strong>
+          <ul>
+            <li>1 ملعقة كبيرة من زيت الزيتون.</li>
+            <li>3 فصوص ثوم مقشرة ومقطعة بشكل ناعم.</li>
+            <li>1 حبة فلفل أحمر طازج، شرائح رفيعة.</li>
+            <li>بضعة أغصان من إكليل الجبل الطازجة.</li>
+            <li>6 حبات طماطم طرية، مفرومة.</li>
+            <li>1/2 ليمونة معصورة.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- 2 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-002</td>
+        <td class="col-name">وجبة الكبسة باللحم</td>
+        <td class="col-price" data-price="95000">95,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> أرز ولحم &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> الخليجي / السعودي<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>500 غرام لحم خروف مقطّع.</li>
+            <li>2 كوب أرز بسمتي.</li>
+            <li>2 حبة بصل مفرومة.</li>
+            <li>3 حبات طماطم مفرومة.</li>
+            <li>1 ملعقة كبيرة بهارات الكبسة.</li>
+            <li>زيت نباتي وملح حسب الذوق.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- 3 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-003</td>
+        <td class="col-name">وجبة المنسف الأردني</td>
+        <td class="col-price" data-price="120000">120,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> أرز ولحم &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> الأردني / الشامي<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>1 كيلو لحم خروف.</li>
+            <li>2 كوب جميد جاف.</li>
+            <li>3 أكواب أرز.</li>
+            <li>خبز الشراك.</li>
+            <li>صنوبر ولوز محمصان.</li>
+            <li>بقدونس مفروم للتزيين.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- 4 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-004</td>
+        <td class="col-name">وجبة الشاورما المختلطة</td>
+        <td class="col-price" data-price="65000">65,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> سندويش &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> الشامي<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>شاورما لحم وفروج مشوية على السيخ.</li>
+            <li>خبز صاج طازج.</li>
+            <li>صلصة طحينة وثوم.</li>
+            <li>بطاطا مقلية وخيار مخلل.</li>
+            <li>بندورة وبصل ومعدنوس.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- 5 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-005</td>
+        <td class="col-name">وجبة المشاوي المشكلة</td>
+        <td class="col-price" data-price="150000">150,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> مشاوي &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> الشامي<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>كباب حلبي مشوي.</li>
+            <li>شيش طاووق على الفحم.</li>
+            <li>كستلاتة لحم غنم.</li>
+            <li>أرز بالشعيرية.</li>
+            <li>خبز عربي وسلطات متنوعة.</li>
+            <li>صلصة الحمص والمتبل والبابا غنوج.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- 6 -->
+      <tr class="meal-row">
+        <td class="col-code">SF-006</td>
+        <td class="col-name">وجبة الكبة بالصينية</td>
+        <td class="col-price" data-price="85000">85,000 ل.س</td>
+        <td><button type="button" class="toggle-btn" onclick="showDetails(this)">عرض التفاصيل</button></td>
+        <td><input type="checkbox" class="meal-check" /></td>
+      </tr>
+      <tr class="details-row" style="display:none;">
+        <td colspan="5">
+          <strong>تصنيف الطعام:</strong> أكلات شعبية &nbsp;|&nbsp;
+          <strong>المطبخ:</strong> السوري الحلبي<br />
+          <strong>المكونات:</strong>
+          <ul>
+            <li>برغل ناعم منقوع.</li>
+            <li>لحم بقر مفروم ناعم.</li>
+            <li>بصل مفروم ناعم.</li>
+            <li>بهارات الكبة (قرفة، كمون، فلفل).</li>
+            <li>صنوبر محمص للحشوة.</li>
+            <li>زيت زيتون وملح.</li>
+          </ul>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <br />
+  <button type="button" class="btn-primary" onclick="continueOrder()">متابعة</button>
+
+  <!-- ─── نموذج الطلب ─── -->
+  <div id="formSection" class="form-section" style="display:none;">
+
+    <h2>نموذج طلب الوجبات</h2>
+
+    <p style="color:#666;font-size:13px;">
+      رقم الحساب المصرفي إلزامي. باقي الحقول اختيارية.
+    </p>
+
+    <form id="orderForm" onsubmit="return submitOrder()" novalidate>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name (اسمان بالإنكليزية)</label>
+          <input type="text" id="fullName" placeholder="e.g.  Mohammad Khair" dir="ltr" />
+          <span class="error-msg" id="fullNameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="bankAccount">* رقم الحساب المصرفي (6 خانات)</label>
+          <input type="text" id="bankAccount" placeholder="055555" maxlength="6" dir="ltr" />
+          <span class="error-msg" id="bankAccountError"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="orderDate">تاريخ الطلب (dd-mm-yyyy)</label>
+          <input type="text" id="orderDate" placeholder="26-04-2026" maxlength="10" dir="ltr" />
+          <span class="error-msg" id="orderDateError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="mobile">رقم الموبايل (Syriatel / MTN)</label>
+          <input type="tel" id="mobile" placeholder="0944123456" maxlength="10" dir="ltr" />
+          <span class="error-msg" id="mobileError"></span>
+        </div>
+      </div>
+
+      <br />
+      <button type="submit" class="btn-primary">إرسال</button>
+      &nbsp;
+      <button type="button" class="btn-secondary" onclick="closeForm()">إلغاء</button>
+
+    </form>
+  </div><!-- /formSection -->
+
+</div><!-- /page -->
+
+<!-- ─── نافذة النجاح ─── -->
+<div id="successModal" class="modal-overlay" style="display:none;">
+  <div class="modal-box">
+    <h2>تم إرسال الطلب بنجاح</h2>
+    <p>شكراً لاختياركم مطعم الأصالة. تفاصيل الطلب:</p>
+
+    <h3>الوجبات المختارة</h3>
+    <table class="info-table">
+      <thead>
+        <tr><th>الرمز</th><th>الوجبة</th><th>السعر</th></tr>
+      </thead>
+      <tbody id="modalMealsBody"></tbody>
+    </table>
+
+    <h3>الفاتورة</h3>
+    <table class="info-table">
+      <tr><td>المبلغ الإجمالي</td><td id="modalSubtotal" dir="ltr"></td></tr>
+      <tr><td>الضريبة (10%)</td><td id="modalTax" dir="ltr"></td></tr>
+      <tr><td><strong>المبلغ الصافي</strong></td><td id="modalNet" dir="ltr"></td></tr>
+    </table>
+
+    <h3>معلومات مقدم الطلب</h3>
+    <table class="info-table">
+      <tr><td>الاسم الكامل</td><td id="modalName" dir="ltr"></td></tr>
+      <tr><td>رقم الحساب المصرفي</td><td id="modalBank" dir="ltr"></td></tr>
+      <tr><td>تاريخ الطلب</td><td id="modalDate" dir="ltr"></td></tr>
+      <tr><td>رقم الموبايل</td><td id="modalMobile" dir="ltr"></td></tr>
+    </table>
+
+    <button type="button" class="btn-primary" onclick="closeModal()">إغلاق</button>
+  </div>
+</div>
+
+<footer>© 2026 مطعم الأصالة — جميع الحقوق محفوظة</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="myFunctions.js"></script>
+</body>
+</html>
